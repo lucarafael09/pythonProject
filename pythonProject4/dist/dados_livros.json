@@ -1,0 +1,9 @@
+{
+    "livros": {
+        "LIVRO001": {
+            "titulo": "You",
+            "autor": "Luca"
+        }
+    },
+    "emprestados": {}
+}

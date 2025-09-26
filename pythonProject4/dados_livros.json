@@ -1,0 +1,31 @@
+{
+    "livros": {
+        "100": {
+            "titulo": "Jogador número um",
+            "autor": "não sei"
+        },
+        "10": {
+            "titulo": "Game of thrones",
+            "autor": "Gabriel"
+        },
+        "200": {
+            "titulo": "Biblia",
+            "autor": "Deus"
+        },
+        "300": {
+            "titulo": "Você",
+            "autor": "slaa"
+        },
+        "400": {
+            "titulo": "Biblia",
+            "autor": "slaa"
+        },
+        "500": {
+            "titulo": "A ilha",
+            "autor": "Anderson"
+        }
+    },
+    "emprestados": {
+        "100": "Anderson"
+    }
+}

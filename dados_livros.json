@@ -1,0 +1,21 @@
+{
+    "livros": {
+        "100": {
+            "titulo": "Jogador n1",
+            "autor": "Luca"
+        },
+        "LIVRO003": {
+            "titulo": "A louca",
+            "autor": "Luca"
+        },
+        "LIVRO004": {
+            "titulo": "O Retorno",
+            "autor": "Luca"
+        },
+        "LIVRO005": {
+            "titulo": "O retorno",
+            "autor": "Luca"
+        }
+    },
+    "emprestados": {}
+}
